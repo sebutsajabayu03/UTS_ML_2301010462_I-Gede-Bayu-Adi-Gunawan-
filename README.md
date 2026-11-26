@@ -1,1 +1,5 @@
-# UTS_ML_2301010462_I-Gede-Bayu-Adi-Gunawan-
+Nama : I Gede Bayu Adi Gunawan 
+Nim : 2301010462 
+ai yang digunakan adalah chatgpt 
+bagian yang menggunakan ai adalah kode program 
+bagian yang tidak menggunakan ai adalah deskripsi diabawah kode 
